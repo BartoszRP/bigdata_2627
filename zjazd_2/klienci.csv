@@ -1,0 +1,1001 @@
+﻿klient_id,imie,miasto
+1,Ewa,Wrocław
+2,Andrzej,Pcim Dolny
+3,Magdalena,Laskowa
+4,Paweł,Laskowa
+5,Ewa,Bobrowniki
+6,Radosław,Pcim Dolny
+7,Adam,Bobrowniki
+8,Ewa,Pcim Dolny
+9,Magdalena,Wrocław
+10,Paweł,Choroszcz
+11,Andrzej,Gdańsk
+12,Magdalena,Bralin
+13,Magdalena,Pcim Dolny
+14,Adam,Choroszcz
+15,Tomasz,Gdańsk
+16,Paweł,Adamczycha
+17,Julia,Wrocław
+18,Magdalena,Bobrowniki
+19,Tomasz,Bobrowniki
+20,Julia,Laskowa
+21,Paweł,Gdańsk
+22,Anna,Adamczycha
+23,Radosław,Choroszcz
+24,Tomasz,Wrocław
+25,Katarzyna,Gdańsk
+26,Anna,Adamczycha
+27,Radosław,Bralin
+28,Adam,Pcim Dolny
+29,Ewa,Bobrowniki
+30,Andrzej,Choroszcz
+31,Katarzyna,Bobrowniki
+32,Adam,Choroszcz
+33,Paweł,Laskowa
+34,Adam,Choroszcz
+35,Ewa,Bobrowniki
+36,Paweł,Choroszcz
+37,Katarzyna,Bralin
+38,Ewa,Laskowa
+39,Julia,Choroszcz
+40,Andrzej,Gdańsk
+41,Katarzyna,Kraków
+42,Julia,Adamczycha
+43,Radosław,Kraków
+44,Katarzyna,Kraków
+45,Radosław,Wrocław
+46,Paweł,Bralin
+47,Julia,Gdańsk
+48,Andrzej,Pcim Dolny
+49,Ewa,Choroszcz
+50,Magdalena,Adamczycha
+51,Adam,Laskowa
+52,Anna,Gdańsk
+53,Andrzej,Bobrowniki
+54,Julia,Pcim Dolny
+55,Magdalena,Wrocław
+56,Andrzej,Wrocław
+57,Julia,Gdańsk
+58,Tomasz,Kraków
+59,Tomasz,Bobrowniki
+60,Radosław,Wrocław
+61,Andrzej,Adamczycha
+62,Tomasz,Wrocław
+63,Julia,Laskowa
+64,Radosław,Choroszcz
+65,Julia,Wrocław
+66,Radosław,Laskowa
+67,Andrzej,Gdańsk
+68,Magdalena,Gdańsk
+69,Ewa,Pcim Dolny
+70,Katarzyna,Wrocław
+71,Magdalena,Adamczycha
+72,Paweł,Wrocław
+73,Julia,Adamczycha
+74,Paweł,Bralin
+75,Magdalena,Pcim Dolny
+76,Radosław,Bralin
+77,Katarzyna,Wrocław
+78,Katarzyna,Pcim Dolny
+79,Anna,Bralin
+80,Katarzyna,Kraków
+81,Ewa,Wrocław
+82,Katarzyna,Bralin
+83,Magdalena,Kraków
+84,Anna,Kraków
+85,Magdalena,Gdańsk
+86,Magdalena,Wrocław
+87,Adam,Kraków
+88,Anna,Gdańsk
+89,Magdalena,Bralin
+90,Adam,Laskowa
+91,Adam,Wrocław
+92,Anna,Pcim Dolny
+93,Paweł,Adamczycha
+94,Radosław,Adamczycha
+95,Ewa,Bralin
+96,Radosław,Bralin
+97,Katarzyna,Kraków
+98,Ewa,Wrocław
+99,Katarzyna,Adamczycha
+100,Magdalena,Adamczycha
+101,Julia,Kraków
+102,Anna,Adamczycha
+103,Ewa,Pcim Dolny
+104,Ewa,Wrocław
+105,Magdalena,Choroszcz
+106,Paweł,Adamczycha
+107,Adam,Bralin
+108,Magdalena,Pcim Dolny
+109,Tomasz,Adamczycha
+110,Adam,Pcim Dolny
+111,Anna,Gdańsk
+112,Adam,Choroszcz
+113,Paweł,Bobrowniki
+114,Adam,Bralin
+115,Anna,Bralin
+116,Paweł,Wrocław
+117,Radosław,Pcim Dolny
+118,Ewa,Kraków
+119,Ewa,Bralin
+120,Katarzyna,Pcim Dolny
+121,Radosław,Pcim Dolny
+122,Radosław,Laskowa
+123,Adam,Laskowa
+124,Ewa,Bobrowniki
+125,Anna,Gdańsk
+126,Andrzej,Bobrowniki
+127,Andrzej,Adamczycha
+128,Paweł,Kraków
+129,Ewa,Adamczycha
+130,Ewa,Adamczycha
+131,Andrzej,Wrocław
+132,Ewa,Adamczycha
+133,Adam,Bobrowniki
+134,Tomasz,Bralin
+135,Julia,Bralin
+136,Radosław,Laskowa
+137,Katarzyna,Kraków
+138,Paweł,Kraków
+139,Tomasz,Wrocław
+140,Andrzej,Bobrowniki
+141,Radosław,Laskowa
+142,Ewa,Kraków
+143,Katarzyna,Bralin
+144,Ewa,Adamczycha
+145,Anna,Adamczycha
+146,Anna,Laskowa
+147,Katarzyna,Bobrowniki
+148,Katarzyna,Bobrowniki
+149,Andrzej,Gdańsk
+150,Katarzyna,Choroszcz
+151,Adam,Kraków
+152,Ewa,Bobrowniki
+153,Tomasz,Bralin
+154,Magdalena,Laskowa
+155,Katarzyna,Gdańsk
+156,Paweł,Pcim Dolny
+157,Anna,Wrocław
+158,Adam,Pcim Dolny
+159,Radosław,Adamczycha
+160,Magdalena,Wrocław
+161,Tomasz,Kraków
+162,Magdalena,Bralin
+163,Katarzyna,Wrocław
+164,Andrzej,Choroszcz
+165,Anna,Pcim Dolny
+166,Anna,Kraków
+167,Radosław,Choroszcz
+168,Andrzej,Adamczycha
+169,Ewa,Choroszcz
+170,Julia,Gdańsk
+171,Adam,Gdańsk
+172,Anna,Laskowa
+173,Paweł,Kraków
+174,Anna,Adamczycha
+175,Magdalena,Bobrowniki
+176,Anna,Gdańsk
+177,Anna,Kraków
+178,Julia,Bobrowniki
+179,Julia,Laskowa
+180,Tomasz,Choroszcz
+181,Ewa,Gdańsk
+182,Paweł,Kraków
+183,Anna,Wrocław
+184,Anna,Bobrowniki
+185,Adam,Choroszcz
+186,Julia,Gdańsk
+187,Paweł,Adamczycha
+188,Radosław,Bobrowniki
+189,Tomasz,Gdańsk
+190,Ewa,Bobrowniki
+191,Andrzej,Choroszcz
+192,Ewa,Gdańsk
+193,Magdalena,Pcim Dolny
+194,Anna,Kraków
+195,Tomasz,Choroszcz
+196,Magdalena,Bobrowniki
+197,Paweł,Adamczycha
+198,Andrzej,Wrocław
+199,Julia,Bobrowniki
+200,Tomasz,Kraków
+201,Tomasz,Gdańsk
+202,Anna,Wrocław
+203,Katarzyna,Bralin
+204,Tomasz,Bobrowniki
+205,Adam,Laskowa
+206,Andrzej,Bralin
+207,Andrzej,Bobrowniki
+208,Adam,Pcim Dolny
+209,Radosław,Laskowa
+210,Adam,Wrocław
+211,Adam,Adamczycha
+212,Andrzej,Pcim Dolny
+213,Ewa,Bralin
+214,Andrzej,Gdańsk
+215,Katarzyna,Kraków
+216,Anna,Adamczycha
+217,Magdalena,Pcim Dolny
+218,Ewa,Gdańsk
+219,Julia,Gdańsk
+220,Magdalena,Bobrowniki
+221,Anna,Pcim Dolny
+222,Katarzyna,Wrocław
+223,Katarzyna,Laskowa
+224,Julia,Laskowa
+225,Ewa,Bralin
+226,Radosław,Bralin
+227,Adam,Laskowa
+228,Ewa,Wrocław
+229,Radosław,Kraków
+230,Katarzyna,Choroszcz
+231,Andrzej,Kraków
+232,Anna,Bobrowniki
+233,Julia,Choroszcz
+234,Anna,Choroszcz
+235,Paweł,Pcim Dolny
+236,Paweł,Wrocław
+237,Ewa,Wrocław
+238,Katarzyna,Choroszcz
+239,Katarzyna,Pcim Dolny
+240,Adam,Choroszcz
+241,Adam,Adamczycha
+242,Adam,Bralin
+243,Andrzej,Bralin
+244,Magdalena,Kraków
+245,Tomasz,Bobrowniki
+246,Magdalena,Bralin
+247,Anna,Gdańsk
+248,Magdalena,Kraków
+249,Andrzej,Bralin
+250,Anna,Bobrowniki
+251,Magdalena,Wrocław
+252,Andrzej,Wrocław
+253,Tomasz,Choroszcz
+254,Magdalena,Adamczycha
+255,Andrzej,Wrocław
+256,Adam,Pcim Dolny
+257,Katarzyna,Bralin
+258,Adam,Pcim Dolny
+259,Katarzyna,Bobrowniki
+260,Julia,Wrocław
+261,Julia,Adamczycha
+262,Julia,Bobrowniki
+263,Tomasz,Gdańsk
+264,Adam,Gdańsk
+265,Katarzyna,Pcim Dolny
+266,Andrzej,Choroszcz
+267,Anna,Kraków
+268,Andrzej,Choroszcz
+269,Anna,Choroszcz
+270,Paweł,Adamczycha
+271,Andrzej,Wrocław
+272,Magdalena,Adamczycha
+273,Magdalena,Bobrowniki
+274,Ewa,Gdańsk
+275,Adam,Adamczycha
+276,Anna,Bobrowniki
+277,Anna,Adamczycha
+278,Adam,Choroszcz
+279,Tomasz,Bralin
+280,Ewa,Pcim Dolny
+281,Tomasz,Kraków
+282,Tomasz,Adamczycha
+283,Tomasz,Kraków
+284,Adam,Laskowa
+285,Tomasz,Adamczycha
+286,Magdalena,Bralin
+287,Julia,Kraków
+288,Paweł,Adamczycha
+289,Anna,Wrocław
+290,Anna,Pcim Dolny
+291,Paweł,Bralin
+292,Adam,Kraków
+293,Andrzej,Bralin
+294,Adam,Bobrowniki
+295,Anna,Pcim Dolny
+296,Anna,Adamczycha
+297,Paweł,Adamczycha
+298,Tomasz,Adamczycha
+299,Adam,Pcim Dolny
+300,Katarzyna,Wrocław
+301,Paweł,Laskowa
+302,Magdalena,Gdańsk
+303,Anna,Choroszcz
+304,Paweł,Kraków
+305,Adam,Wrocław
+306,Anna,Kraków
+307,Andrzej,Adamczycha
+308,Paweł,Bralin
+309,Ewa,Kraków
+310,Anna,Adamczycha
+311,Adam,Kraków
+312,Julia,Bralin
+313,Katarzyna,Adamczycha
+314,Radosław,Laskowa
+315,Tomasz,Wrocław
+316,Radosław,Bobrowniki
+317,Adam,Choroszcz
+318,Magdalena,Pcim Dolny
+319,Magdalena,Choroszcz
+320,Julia,Choroszcz
+321,Tomasz,Adamczycha
+322,Ewa,Laskowa
+323,Julia,Bobrowniki
+324,Radosław,Wrocław
+325,Julia,Wrocław
+326,Radosław,Bralin
+327,Anna,Pcim Dolny
+328,Magdalena,Kraków
+329,Anna,Laskowa
+330,Katarzyna,Kraków
+331,Tomasz,Bobrowniki
+332,Ewa,Choroszcz
+333,Radosław,Wrocław
+334,Ewa,Bobrowniki
+335,Radosław,Choroszcz
+336,Adam,Wrocław
+337,Julia,Choroszcz
+338,Katarzyna,Pcim Dolny
+339,Magdalena,Laskowa
+340,Radosław,Bobrowniki
+341,Ewa,Bobrowniki
+342,Katarzyna,Gdańsk
+343,Andrzej,Adamczycha
+344,Andrzej,Pcim Dolny
+345,Anna,Pcim Dolny
+346,Magdalena,Kraków
+347,Adam,Choroszcz
+348,Ewa,Adamczycha
+349,Julia,Laskowa
+350,Julia,Laskowa
+351,Ewa,Pcim Dolny
+352,Tomasz,Laskowa
+353,Adam,Gdańsk
+354,Katarzyna,Bobrowniki
+355,Radosław,Bralin
+356,Tomasz,Kraków
+357,Radosław,Choroszcz
+358,Radosław,Choroszcz
+359,Tomasz,Wrocław
+360,Anna,Bralin
+361,Andrzej,Pcim Dolny
+362,Radosław,Gdańsk
+363,Tomasz,Bobrowniki
+364,Tomasz,Bobrowniki
+365,Paweł,Gdańsk
+366,Anna,Adamczycha
+367,Magdalena,Wrocław
+368,Paweł,Choroszcz
+369,Paweł,Bralin
+370,Ewa,Laskowa
+371,Andrzej,Wrocław
+372,Tomasz,Bralin
+373,Andrzej,Kraków
+374,Adam,Kraków
+375,Ewa,Wrocław
+376,Magdalena,Pcim Dolny
+377,Andrzej,Bralin
+378,Julia,Bralin
+379,Radosław,Gdańsk
+380,Adam,Pcim Dolny
+381,Anna,Choroszcz
+382,Magdalena,Choroszcz
+383,Adam,Laskowa
+384,Radosław,Bobrowniki
+385,Ewa,Kraków
+386,Radosław,Choroszcz
+387,Paweł,Pcim Dolny
+388,Radosław,Bralin
+389,Paweł,Choroszcz
+390,Ewa,Bralin
+391,Katarzyna,Choroszcz
+392,Paweł,Kraków
+393,Anna,Choroszcz
+394,Radosław,Pcim Dolny
+395,Radosław,Choroszcz
+396,Anna,Bobrowniki
+397,Julia,Kraków
+398,Tomasz,Pcim Dolny
+399,Katarzyna,Gdańsk
+400,Magdalena,Pcim Dolny
+401,Paweł,Bobrowniki
+402,Anna,Kraków
+403,Ewa,Gdańsk
+404,Paweł,Bobrowniki
+405,Tomasz,Bobrowniki
+406,Ewa,Wrocław
+407,Adam,Kraków
+408,Radosław,Pcim Dolny
+409,Adam,Bralin
+410,Paweł,Bralin
+411,Tomasz,Pcim Dolny
+412,Katarzyna,Pcim Dolny
+413,Paweł,Kraków
+414,Anna,Pcim Dolny
+415,Andrzej,Wrocław
+416,Paweł,Gdańsk
+417,Radosław,Pcim Dolny
+418,Radosław,Bralin
+419,Paweł,Pcim Dolny
+420,Ewa,Wrocław
+421,Andrzej,Choroszcz
+422,Anna,Choroszcz
+423,Paweł,Bobrowniki
+424,Ewa,Laskowa
+425,Radosław,Gdańsk
+426,Radosław,Adamczycha
+427,Tomasz,Bobrowniki
+428,Paweł,Choroszcz
+429,Andrzej,Bralin
+430,Julia,Adamczycha
+431,Andrzej,Bobrowniki
+432,Radosław,Adamczycha
+433,Radosław,Kraków
+434,Adam,Laskowa
+435,Radosław,Kraków
+436,Anna,Adamczycha
+437,Magdalena,Kraków
+438,Paweł,Wrocław
+439,Andrzej,Choroszcz
+440,Magdalena,Wrocław
+441,Ewa,Pcim Dolny
+442,Julia,Kraków
+443,Anna,Pcim Dolny
+444,Andrzej,Bralin
+445,Magdalena,Gdańsk
+446,Julia,Bralin
+447,Adam,Adamczycha
+448,Anna,Choroszcz
+449,Anna,Kraków
+450,Adam,Bobrowniki
+451,Paweł,Gdańsk
+452,Adam,Laskowa
+453,Anna,Laskowa
+454,Anna,Laskowa
+455,Magdalena,Kraków
+456,Radosław,Laskowa
+457,Julia,Wrocław
+458,Adam,Gdańsk
+459,Julia,Wrocław
+460,Adam,Gdańsk
+461,Ewa,Wrocław
+462,Anna,Gdańsk
+463,Radosław,Pcim Dolny
+464,Magdalena,Kraków
+465,Radosław,Kraków
+466,Radosław,Laskowa
+467,Radosław,Bralin
+468,Julia,Laskowa
+469,Adam,Adamczycha
+470,Katarzyna,Wrocław
+471,Ewa,Gdańsk
+472,Andrzej,Bralin
+473,Radosław,Adamczycha
+474,Paweł,Kraków
+475,Julia,Kraków
+476,Magdalena,Laskowa
+477,Andrzej,Wrocław
+478,Katarzyna,Bralin
+479,Paweł,Choroszcz
+480,Katarzyna,Adamczycha
+481,Andrzej,Adamczycha
+482,Radosław,Laskowa
+483,Paweł,Kraków
+484,Katarzyna,Laskowa
+485,Magdalena,Gdańsk
+486,Adam,Bralin
+487,Anna,Wrocław
+488,Adam,Pcim Dolny
+489,Andrzej,Bobrowniki
+490,Julia,Bobrowniki
+491,Anna,Laskowa
+492,Ewa,Gdańsk
+493,Magdalena,Bralin
+494,Ewa,Choroszcz
+495,Paweł,Bobrowniki
+496,Anna,Bralin
+497,Ewa,Wrocław
+498,Ewa,Gdańsk
+499,Katarzyna,Kraków
+500,Adam,Bralin
+501,Katarzyna,Wrocław
+502,Anna,Choroszcz
+503,Anna,Pcim Dolny
+504,Andrzej,Kraków
+505,Katarzyna,Pcim Dolny
+506,Tomasz,Choroszcz
+507,Adam,Wrocław
+508,Anna,Bobrowniki
+509,Andrzej,Pcim Dolny
+510,Katarzyna,Kraków
+511,Adam,Laskowa
+512,Katarzyna,Adamczycha
+513,Ewa,Bralin
+514,Andrzej,Bobrowniki
+515,Adam,Pcim Dolny
+516,Radosław,Bralin
+517,Paweł,Laskowa
+518,Paweł,Choroszcz
+519,Adam,Adamczycha
+520,Katarzyna,Wrocław
+521,Andrzej,Laskowa
+522,Paweł,Laskowa
+523,Andrzej,Choroszcz
+524,Paweł,Gdańsk
+525,Ewa,Choroszcz
+526,Katarzyna,Gdańsk
+527,Ewa,Gdańsk
+528,Paweł,Bobrowniki
+529,Radosław,Bobrowniki
+530,Radosław,Kraków
+531,Ewa,Pcim Dolny
+532,Radosław,Pcim Dolny
+533,Paweł,Wrocław
+534,Adam,Pcim Dolny
+535,Ewa,Bobrowniki
+536,Julia,Kraków
+537,Katarzyna,Kraków
+538,Radosław,Gdańsk
+539,Radosław,Choroszcz
+540,Anna,Wrocław
+541,Tomasz,Gdańsk
+542,Ewa,Choroszcz
+543,Magdalena,Pcim Dolny
+544,Radosław,Gdańsk
+545,Katarzyna,Bralin
+546,Julia,Pcim Dolny
+547,Radosław,Choroszcz
+548,Julia,Wrocław
+549,Paweł,Choroszcz
+550,Paweł,Gdańsk
+551,Tomasz,Gdańsk
+552,Adam,Laskowa
+553,Magdalena,Wrocław
+554,Anna,Pcim Dolny
+555,Tomasz,Kraków
+556,Andrzej,Wrocław
+557,Anna,Kraków
+558,Ewa,Wrocław
+559,Katarzyna,Wrocław
+560,Andrzej,Choroszcz
+561,Andrzej,Wrocław
+562,Tomasz,Laskowa
+563,Adam,Gdańsk
+564,Tomasz,Adamczycha
+565,Ewa,Kraków
+566,Radosław,Gdańsk
+567,Radosław,Adamczycha
+568,Adam,Kraków
+569,Ewa,Kraków
+570,Adam,Adamczycha
+571,Julia,Wrocław
+572,Radosław,Pcim Dolny
+573,Andrzej,Bralin
+574,Magdalena,Gdańsk
+575,Katarzyna,Choroszcz
+576,Ewa,Gdańsk
+577,Anna,Choroszcz
+578,Adam,Adamczycha
+579,Katarzyna,Choroszcz
+580,Anna,Kraków
+581,Katarzyna,Pcim Dolny
+582,Magdalena,Pcim Dolny
+583,Anna,Kraków
+584,Tomasz,Laskowa
+585,Paweł,Adamczycha
+586,Tomasz,Laskowa
+587,Radosław,Laskowa
+588,Paweł,Gdańsk
+589,Tomasz,Gdańsk
+590,Paweł,Bralin
+591,Paweł,Choroszcz
+592,Andrzej,Kraków
+593,Adam,Gdańsk
+594,Adam,Adamczycha
+595,Andrzej,Choroszcz
+596,Katarzyna,Bralin
+597,Julia,Bralin
+598,Katarzyna,Adamczycha
+599,Anna,Laskowa
+600,Anna,Pcim Dolny
+601,Paweł,Adamczycha
+602,Tomasz,Bobrowniki
+603,Tomasz,Adamczycha
+604,Adam,Bralin
+605,Ewa,Kraków
+606,Katarzyna,Gdańsk
+607,Radosław,Kraków
+608,Magdalena,Bralin
+609,Tomasz,Gdańsk
+610,Magdalena,Bobrowniki
+611,Paweł,Pcim Dolny
+612,Magdalena,Choroszcz
+613,Radosław,Bralin
+614,Andrzej,Bralin
+615,Radosław,Bralin
+616,Magdalena,Gdańsk
+617,Radosław,Wrocław
+618,Julia,Adamczycha
+619,Paweł,Wrocław
+620,Katarzyna,Bobrowniki
+621,Andrzej,Pcim Dolny
+622,Tomasz,Laskowa
+623,Anna,Bobrowniki
+624,Katarzyna,Laskowa
+625,Anna,Laskowa
+626,Paweł,Pcim Dolny
+627,Andrzej,Kraków
+628,Adam,Wrocław
+629,Tomasz,Bralin
+630,Julia,Choroszcz
+631,Adam,Laskowa
+632,Paweł,Bobrowniki
+633,Katarzyna,Kraków
+634,Julia,Laskowa
+635,Radosław,Kraków
+636,Magdalena,Kraków
+637,Julia,Laskowa
+638,Paweł,Gdańsk
+639,Ewa,Adamczycha
+640,Magdalena,Bralin
+641,Anna,Bralin
+642,Tomasz,Gdańsk
+643,Anna,Bralin
+644,Julia,Kraków
+645,Anna,Pcim Dolny
+646,Paweł,Bobrowniki
+647,Radosław,Wrocław
+648,Katarzyna,Bralin
+649,Tomasz,Pcim Dolny
+650,Anna,Laskowa
+651,Anna,Adamczycha
+652,Julia,Kraków
+653,Katarzyna,Adamczycha
+654,Adam,Bobrowniki
+655,Anna,Bobrowniki
+656,Paweł,Gdańsk
+657,Ewa,Choroszcz
+658,Tomasz,Gdańsk
+659,Anna,Pcim Dolny
+660,Paweł,Adamczycha
+661,Paweł,Choroszcz
+662,Tomasz,Laskowa
+663,Adam,Kraków
+664,Paweł,Adamczycha
+665,Ewa,Gdańsk
+666,Paweł,Wrocław
+667,Paweł,Choroszcz
+668,Paweł,Choroszcz
+669,Radosław,Kraków
+670,Radosław,Bralin
+671,Adam,Bobrowniki
+672,Anna,Bobrowniki
+673,Paweł,Wrocław
+674,Katarzyna,Pcim Dolny
+675,Anna,Pcim Dolny
+676,Adam,Laskowa
+677,Andrzej,Adamczycha
+678,Anna,Bralin
+679,Anna,Gdańsk
+680,Magdalena,Choroszcz
+681,Julia,Wrocław
+682,Magdalena,Bobrowniki
+683,Ewa,Laskowa
+684,Radosław,Pcim Dolny
+685,Radosław,Wrocław
+686,Julia,Choroszcz
+687,Tomasz,Gdańsk
+688,Tomasz,Laskowa
+689,Adam,Choroszcz
+690,Julia,Bobrowniki
+691,Anna,Bobrowniki
+692,Tomasz,Bobrowniki
+693,Paweł,Wrocław
+694,Katarzyna,Wrocław
+695,Anna,Pcim Dolny
+696,Ewa,Pcim Dolny
+697,Paweł,Gdańsk
+698,Paweł,Laskowa
+699,Julia,Kraków
+700,Adam,Kraków
+701,Ewa,Choroszcz
+702,Tomasz,Bobrowniki
+703,Julia,Laskowa
+704,Tomasz,Wrocław
+705,Julia,Adamczycha
+706,Julia,Bralin
+707,Julia,Gdańsk
+708,Adam,Bobrowniki
+709,Julia,Bobrowniki
+710,Andrzej,Bobrowniki
+711,Katarzyna,Wrocław
+712,Tomasz,Wrocław
+713,Anna,Bralin
+714,Magdalena,Laskowa
+715,Ewa,Bobrowniki
+716,Radosław,Kraków
+717,Adam,Pcim Dolny
+718,Anna,Kraków
+719,Paweł,Choroszcz
+720,Andrzej,Kraków
+721,Radosław,Choroszcz
+722,Magdalena,Adamczycha
+723,Anna,Pcim Dolny
+724,Radosław,Kraków
+725,Anna,Adamczycha
+726,Andrzej,Gdańsk
+727,Magdalena,Laskowa
+728,Paweł,Adamczycha
+729,Julia,Laskowa
+730,Tomasz,Kraków
+731,Paweł,Adamczycha
+732,Julia,Pcim Dolny
+733,Adam,Kraków
+734,Katarzyna,Bobrowniki
+735,Ewa,Wrocław
+736,Ewa,Adamczycha
+737,Tomasz,Pcim Dolny
+738,Magdalena,Gdańsk
+739,Andrzej,Bobrowniki
+740,Magdalena,Gdańsk
+741,Andrzej,Kraków
+742,Magdalena,Wrocław
+743,Katarzyna,Adamczycha
+744,Adam,Adamczycha
+745,Adam,Kraków
+746,Julia,Kraków
+747,Radosław,Wrocław
+748,Adam,Pcim Dolny
+749,Adam,Pcim Dolny
+750,Paweł,Wrocław
+751,Paweł,Pcim Dolny
+752,Julia,Choroszcz
+753,Radosław,Laskowa
+754,Tomasz,Wrocław
+755,Paweł,Wrocław
+756,Tomasz,Bralin
+757,Anna,Bobrowniki
+758,Paweł,Bobrowniki
+759,Katarzyna,Choroszcz
+760,Radosław,Kraków
+761,Julia,Kraków
+762,Anna,Gdańsk
+763,Radosław,Choroszcz
+764,Katarzyna,Wrocław
+765,Radosław,Choroszcz
+766,Katarzyna,Choroszcz
+767,Katarzyna,Choroszcz
+768,Tomasz,Bobrowniki
+769,Magdalena,Choroszcz
+770,Anna,Laskowa
+771,Radosław,Kraków
+772,Andrzej,Gdańsk
+773,Anna,Laskowa
+774,Magdalena,Gdańsk
+775,Anna,Bralin
+776,Adam,Gdańsk
+777,Andrzej,Kraków
+778,Magdalena,Kraków
+779,Tomasz,Choroszcz
+780,Radosław,Adamczycha
+781,Ewa,Bralin
+782,Magdalena,Wrocław
+783,Julia,Pcim Dolny
+784,Radosław,Gdańsk
+785,Magdalena,Adamczycha
+786,Adam,Choroszcz
+787,Ewa,Bobrowniki
+788,Adam,Wrocław
+789,Ewa,Adamczycha
+790,Julia,Bobrowniki
+791,Radosław,Bralin
+792,Tomasz,Choroszcz
+793,Adam,Wrocław
+794,Adam,Wrocław
+795,Katarzyna,Wrocław
+796,Ewa,Bralin
+797,Paweł,Gdańsk
+798,Radosław,Bralin
+799,Ewa,Pcim Dolny
+800,Katarzyna,Kraków
+801,Anna,Choroszcz
+802,Ewa,Bralin
+803,Tomasz,Bobrowniki
+804,Radosław,Pcim Dolny
+805,Katarzyna,Kraków
+806,Anna,Gdańsk
+807,Andrzej,Bobrowniki
+808,Katarzyna,Choroszcz
+809,Andrzej,Bobrowniki
+810,Radosław,Kraków
+811,Adam,Bobrowniki
+812,Katarzyna,Laskowa
+813,Julia,Adamczycha
+814,Andrzej,Gdańsk
+815,Tomasz,Kraków
+816,Julia,Bobrowniki
+817,Magdalena,Adamczycha
+818,Magdalena,Adamczycha
+819,Anna,Bobrowniki
+820,Adam,Choroszcz
+821,Radosław,Laskowa
+822,Katarzyna,Bralin
+823,Paweł,Laskowa
+824,Tomasz,Bobrowniki
+825,Andrzej,Gdańsk
+826,Radosław,Bralin
+827,Julia,Kraków
+828,Magdalena,Laskowa
+829,Tomasz,Bobrowniki
+830,Paweł,Laskowa
+831,Katarzyna,Bralin
+832,Anna,Pcim Dolny
+833,Paweł,Laskowa
+834,Tomasz,Kraków
+835,Paweł,Kraków
+836,Tomasz,Wrocław
+837,Tomasz,Laskowa
+838,Ewa,Choroszcz
+839,Andrzej,Adamczycha
+840,Magdalena,Adamczycha
+841,Ewa,Adamczycha
+842,Katarzyna,Pcim Dolny
+843,Ewa,Wrocław
+844,Adam,Pcim Dolny
+845,Adam,Laskowa
+846,Magdalena,Laskowa
+847,Paweł,Laskowa
+848,Andrzej,Gdańsk
+849,Magdalena,Adamczycha
+850,Tomasz,Gdańsk
+851,Julia,Wrocław
+852,Andrzej,Pcim Dolny
+853,Andrzej,Adamczycha
+854,Tomasz,Gdańsk
+855,Tomasz,Gdańsk
+856,Anna,Bobrowniki
+857,Magdalena,Gdańsk
+858,Tomasz,Choroszcz
+859,Adam,Choroszcz
+860,Katarzyna,Pcim Dolny
+861,Julia,Choroszcz
+862,Magdalena,Pcim Dolny
+863,Radosław,Pcim Dolny
+864,Adam,Wrocław
+865,Paweł,Bobrowniki
+866,Tomasz,Laskowa
+867,Radosław,Kraków
+868,Tomasz,Pcim Dolny
+869,Andrzej,Bralin
+870,Adam,Laskowa
+871,Andrzej,Adamczycha
+872,Anna,Choroszcz
+873,Andrzej,Kraków
+874,Anna,Bralin
+875,Anna,Laskowa
+876,Radosław,Wrocław
+877,Tomasz,Adamczycha
+878,Paweł,Kraków
+879,Andrzej,Bobrowniki
+880,Adam,Wrocław
+881,Anna,Bralin
+882,Tomasz,Kraków
+883,Julia,Wrocław
+884,Magdalena,Adamczycha
+885,Radosław,Bobrowniki
+886,Paweł,Wrocław
+887,Ewa,Gdańsk
+888,Radosław,Bobrowniki
+889,Julia,Bralin
+890,Magdalena,Adamczycha
+891,Julia,Choroszcz
+892,Andrzej,Choroszcz
+893,Anna,Choroszcz
+894,Paweł,Kraków
+895,Katarzyna,Bralin
+896,Anna,Adamczycha
+897,Katarzyna,Bobrowniki
+898,Magdalena,Kraków
+899,Tomasz,Bralin
+900,Ewa,Gdańsk
+901,Adam,Adamczycha
+902,Anna,Choroszcz
+903,Paweł,Wrocław
+904,Julia,Adamczycha
+905,Paweł,Pcim Dolny
+906,Magdalena,Bralin
+907,Katarzyna,Laskowa
+908,Julia,Gdańsk
+909,Adam,Adamczycha
+910,Adam,Laskowa
+911,Anna,Pcim Dolny
+912,Magdalena,Bobrowniki
+913,Tomasz,Wrocław
+914,Magdalena,Laskowa
+915,Katarzyna,Bralin
+916,Paweł,Choroszcz
+917,Adam,Pcim Dolny
+918,Paweł,Wrocław
+919,Paweł,Gdańsk
+920,Paweł,Choroszcz
+921,Adam,Adamczycha
+922,Radosław,Laskowa
+923,Andrzej,Wrocław
+924,Katarzyna,Kraków
+925,Radosław,Bobrowniki
+926,Katarzyna,Bobrowniki
+927,Julia,Pcim Dolny
+928,Magdalena,Gdańsk
+929,Magdalena,Pcim Dolny
+930,Ewa,Kraków
+931,Magdalena,Bralin
+932,Adam,Gdańsk
+933,Tomasz,Bralin
+934,Anna,Gdańsk
+935,Ewa,Gdańsk
+936,Anna,Kraków
+937,Katarzyna,Adamczycha
+938,Anna,Kraków
+939,Anna,Gdańsk
+940,Ewa,Wrocław
+941,Julia,Bralin
+942,Paweł,Kraków
+943,Magdalena,Adamczycha
+944,Magdalena,Laskowa
+945,Adam,Pcim Dolny
+946,Ewa,Gdańsk
+947,Adam,Laskowa
+948,Tomasz,Bobrowniki
+949,Tomasz,Choroszcz
+950,Adam,Adamczycha
+951,Ewa,Choroszcz
+952,Adam,Adamczycha
+953,Magdalena,Wrocław
+954,Radosław,Pcim Dolny
+955,Andrzej,Laskowa
+956,Anna,Bralin
+957,Andrzej,Adamczycha
+958,Ewa,Bralin
+959,Andrzej,Pcim Dolny
+960,Tomasz,Gdańsk
+961,Katarzyna,Bobrowniki
+962,Anna,Laskowa
+963,Paweł,Pcim Dolny
+964,Ewa,Pcim Dolny
+965,Anna,Wrocław
+966,Andrzej,Choroszcz
+967,Tomasz,Bobrowniki
+968,Julia,Laskowa
+969,Radosław,Gdańsk
+970,Paweł,Gdańsk
+971,Radosław,Kraków
+972,Anna,Pcim Dolny
+973,Tomasz,Adamczycha
+974,Tomasz,Wrocław
+975,Andrzej,Bobrowniki
+976,Magdalena,Gdańsk
+977,Andrzej,Laskowa
+978,Magdalena,Kraków
+979,Magdalena,Laskowa
+980,Paweł,Wrocław
+981,Andrzej,Adamczycha
+982,Julia,Kraków
+983,Adam,Kraków
+984,Adam,Choroszcz
+985,Andrzej,Bobrowniki
+986,Andrzej,Kraków
+987,Radosław,Choroszcz
+988,Paweł,Choroszcz
+989,Andrzej,Wrocław
+990,Radosław,Bralin
+991,Magdalena,Laskowa
+992,Tomasz,Adamczycha
+993,Tomasz,Laskowa
+994,Magdalena,Kraków
+995,Ewa,Adamczycha
+996,Radosław,Gdańsk
+997,Radosław,Bralin
+998,Magdalena,Gdańsk
+999,Julia,Gdańsk
+1000,Katarzyna,Bobrowniki

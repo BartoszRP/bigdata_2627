@@ -1,0 +1,9 @@
+{
+    "id": 1,
+    "login": "janek99",
+    "aktywny": true,
+    "role": [
+        "uczen",
+        "admin"
+    ]
+}
