@@ -1,0 +1,1 @@
+Mini projekt dla chetnych
