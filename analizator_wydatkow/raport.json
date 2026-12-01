@@ -1,0 +1,22 @@
+{
+    "liczba_wydatkow": 10,
+    "suma_wydatkow": 490.0,
+    "sredni_wydatek": 49.0,
+    "unikalne_kategorie": [
+        "Zywnosc",
+        "Rozrywka",
+        "Rachunki",
+        "Transport"
+    ],
+    "wydatki_wg_kategorii": {
+        "Zywnosc": 65.0,
+        "Transport": 215.0,
+        "Rozrywka": 80.0,
+        "Rachunki": 130.0
+    },
+    "najdrozszy_wydatek": {
+        "nazwa": "Paliwo",
+        "kategoria": "Transport",
+        "kwota": 200.0
+    }
+}
